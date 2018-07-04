@@ -4,4 +4,4 @@
 * Zeit
 * [Lifestyle Capitol City](Lifestyle-Capitol-City)
 * [A Sinking Ship](A-Sinking-Ship)
-* Kein Stil
+* [Kein Stil]
